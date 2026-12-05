@@ -107,7 +107,7 @@ html_theme_options = {
     "show_prev_next": True,
     "footer_start": ["copyright"],
     "footer_end": [],
-    "pygments_light_style": "default",
-    "pygments_dark_style": "github-dark",
+    "pygment_light_style": "default",
+    "pygment_dark_style": "github-dark",
 }
 html_sidebars = {"**": ["sidebar-globaltoc"]}
